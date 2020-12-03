@@ -1,4 +1,4 @@
-You can customize the inputlist based picker that is used for code-actions and various other actions by overriding the `require(jdtls.ui).pick_one_async` function:
+You can customize the inputlist based picker that is used for code-actions and various other actions by overriding the `require('jdtls.ui').pick_one_async` function:
 
 
 If using [nvim-fzy][1]:

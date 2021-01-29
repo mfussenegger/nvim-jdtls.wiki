@@ -15,7 +15,7 @@ lua <<
 local finders = require'telescope.finders'
 local sorters = require'telescope.sorters'
 local actions = require'telescope.actions'
-function(items, prompt, label_fn, cb)
+require('jdtls.ui').pick_one_async = function(items, prompt, label_fn, cb)
   local opts = {}
   pickers.new(opts, {
     prompt_title = prompt,

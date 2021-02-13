@@ -44,6 +44,16 @@ require('jdtls.ui').pick_one_async = function(items, prompt, label_fn, cb)
 EOF
 ```
 
+If using [nvim-lsputils][3]:
+
+```lua
+local jdtls_ui = require'jdtls.ui'
+function jdtls_ui.pick_one_async(items, _, _, cb)
+  require'lsputil.codeAction'.code_action_handler(nil, nil, items, nil, nil, nil, cb)
+end
+```
+
 
 [1]: https://github.com/mfussenegger/nvim-fzy
 [2]: https://github.com/nvim-telescope/telescope.nvim
+[3]: https://github.com/RishabhRD/nvim-lsputils

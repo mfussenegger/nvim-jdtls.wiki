@@ -307,4 +307,5 @@ augroup end
 
 ## [@mfussenegger](https://github.com/mfussenegger) Configuration
 
-[See dotfiles](https://github.com/mfussenegger/dotfiles/blob/89a0acc43ac1d8c2ee475a00b8a448a23b8c1c26/vim/.config/nvim/lua/lsp-config.lua#L126-L196)
+- [Lua config](https://github.com/mfussenegger/dotfiles/blob/89a0acc43ac1d8c2ee475a00b8a448a23b8c1c26/vim/.config/nvim/lua/lsp-config.lua#L126-L196)
+- [Language server and bundle installation via Ansible](https://github.com/mfussenegger/dotfiles/blob/3015392aed49125bb6d9bf6be8afbab020ac2157/playbooks/roles/lang-java/tasks/main.yml#L1-L39)

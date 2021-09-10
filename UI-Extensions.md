@@ -51,7 +51,7 @@ If using [nvim-lsputils][3]:
 ```lua
 local jdtls_ui = require'jdtls.ui'
 function jdtls_ui.pick_one_async(items, _, _, cb)
-  require'lsputil.codeAction'.code_action_handler(nil, nil, items, nil, nil, nil, cb)
+  require'lsputil.codeAction'.code_action_handlerr(nil, items, nil, nil, cb)
 end
 ```
 

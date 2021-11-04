@@ -1,4 +1,6 @@
-You can customize the inputlist based picker that is used for code-actions and various other actions by overriding the `require('jdtls.ui').pick_one_async` function:
+If you are on Neovim >= 0.6, nvim-jdtls uses `vim.ui.select`, that means plugins providing a `vim.ui.select` implementation will automatically be utilized.
+
+If you're on an earlier version of Neovim or don't use a plugin providing a `vim.ui.select` implementation you can customize the inputlist based picker that is used for code-actions and various other actions by overriding the `require('jdtls.ui').pick_one_async` function:
 
 
 If using [nvim-fzy][1]:

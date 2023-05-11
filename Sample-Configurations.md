@@ -312,7 +312,7 @@ augroup end
 ## Windows Configuration
 
 <details>
-  <summary>ftplug/java.lua</summary>
+  <summary>ftplugin/java.lua</summary>
 
 ```lua
 -- Eclipse Java development tools (JDT) Language Server downloaded from:

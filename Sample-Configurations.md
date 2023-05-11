@@ -351,7 +351,7 @@ local config = {
   cmd = {
     -- This sample path was tested on Cygwin, a "unix-like" Windows environment.
     -- Please contribute to this Wiki if this doesn't work for another Windows
-    -- environment like [Git for Windows](https://gitforwindows.org/) or Powershell.
+    -- environment like [Git for Windows](https://gitforwindows.org/) or PowerShell.
     -- JDTLS currently needs Java 17 to work, but you can replace this line with "java"
     -- if Java 17 is on your PATH.
     "C:/Program Files/Java/jdk-17.0.4.1/bin/java",

@@ -402,8 +402,6 @@ jdtls.start_or_attach(config)
 I'm coming from [kickstart](https://github.com/nvim-lua/kickstart.nvim) so I'm using:
   - [Lazy](https://github.com/folke/lazy.nvim)
   - [Mason](https://github.com/williamboman/mason.nvim)
-  - [Telescope](https://github.com/nvim-telescope/telescope.nvim)
-  - [Lspsaga](https://github.com/nvimdev/lspsaga.nvim)
 
 <details>
   <summary>lua/jdtls/jdtls_setup.lua</summary>
@@ -699,7 +697,7 @@ local vmappings = {
 which_key.register(mappings, opts)
 which_key.register(vmappings, vopts)
 
--- If you want you can add here Old School Mappings.
+-- If you want you can add here Old School Mappings. Me I setup Telescope, LSP and Lspsaga mapping somewhere else and I just reuse them
 
 -- vim.keymap.set("gI", vim.lsp.buf.implementation,{ desc = "[G]oto [I]mplementation" })
 -- vim.keymap.set("<leader>D", vim.lsp.buf.type_definition,{ desc = "Type [D]efinition" })

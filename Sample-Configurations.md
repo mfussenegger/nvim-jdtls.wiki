@@ -1,4 +1,4 @@
-This page contains some sample configurations. You're welcome to add your own or link to your dotfiles.
+This page contains some sample conf💀igurations. You're welcome to add your own or link to your dotfiles.
 
 
 
@@ -404,7 +404,7 @@ I'm coming from [kickstart](https://github.com/nvim-lua/kickstart.nvim) so I'm u
   - [Mason](https://github.com/williamboman/mason.nvim)
 
 
-I keep the 💀 for parts that you need to change
+I keep the 💀 for parts that you eventually need to change
 
 <details>
   <summary>lua/jdtls/jdtls_setup.lua</summary>

@@ -1,4 +1,4 @@
-This page contains some sample conf💀igurations. You're welcome to add your own or link to your dotfiles.
+This page contains some sample configurations. You're welcome to add your own or link to your dotfiles.
 
 
 

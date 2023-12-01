@@ -403,6 +403,7 @@ I'm coming from [kickstart](https://github.com/nvim-lua/kickstart.nvim) so I'm u
   - [Lazy](https://github.com/folke/lazy.nvim)
   - [Mason](https://github.com/williamboman/mason.nvim)
 
+
 I keep the 💀 for parts that you need to change
 
 <details>

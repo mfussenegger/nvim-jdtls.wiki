@@ -865,3 +865,11 @@ augroup end
 ```
 
 </details>
+
+## [@qmi03](https://github.com/qmi03) Configuration
+- [lua/plugins/java.lua](https://github.com/qmi03/nvim_config/blob/master/lua/plugins/java.lua). 
+You can see my full setup with other plugins at [this repo](https://github.com/qmi03/nvim_config).  
+I'm using:
+  - [Lazy](https://github.com/folke/lazy.nvim)
+  - [Mason](https://github.com/williamboman/mason.nvim)
+

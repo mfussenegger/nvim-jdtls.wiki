@@ -873,7 +873,7 @@ I'm using:
   - [Lazy](https://github.com/folke/lazy.nvim)
   - [Mason](https://github.com/williamboman/mason.nvim)
 
-## [@bearbaka](https://github.com/bearbaka) Configuration
+## [@adiyat-a](https://github.com/adiyat-a) Configuration
 
 <details>
 
@@ -1175,4 +1175,4 @@ return {
 
 </details>
 
-For full configuration, see [this](https://github.com/bearbaka/atom-vim).
+For full configuration, see [this](https://github.com/adiyat-a/atom-vim).
